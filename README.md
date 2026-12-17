@@ -1,3 +1,5 @@
+**MOD IS NOT FINISHED YET**
+
 Modrinth: https://modrinth.com/mod/viljes-silent-gloves
 
 This mod adds **Silent Gloves** and **9 weapons** from _Library of Ruina_.
