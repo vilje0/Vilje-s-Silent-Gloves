@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com/silentgloves/silent_gloves/mod_mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [ "PlayerRendererHandMixin" ],
+  "injectors": { "defaultRequire": 1 }
+}
