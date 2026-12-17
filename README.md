@@ -4,11 +4,11 @@ This mod adds **Silent Gloves** and **9 weapons** from _Library of Ruina_.
 
 ### How it works:
 
- When you obtain the **Silent Gloves**, equip them in _gloves_ slot from **Curios**. You can interact with them using a special keybing(**R** by default), or by holding and scrolling your mouse wheel. 
+ When you obtain the **Silent Gloves**, equip them in _gloves_ slot from **Curios**. You can interact with them using a special keybind(**R** by default), or by holding and scrolling your mouse wheel. 
 
-In first vatiant you **will change weapon on the next one**, in second you can **choose weapon, by scrolling your mouse wheel**. 
+In first variant you **will change weapon on the next one**, in second you can **choose weapon, by scrolling your mouse wheel**. 
 
- When you hit an entity with **a weapon from Silent Gloves**, you recive one **Furioso Stack**(only one per weapon). When it reach 9, by pressiing the _keybing_ again, instead of change weapons, you will use **special attack Furioso**.
+ When you hit an entity with **a weapon from Silent Gloves**, you receive one **Furioso Stack**(only one per weapon). When it reach 9, by pressing the _keybing_ again, instead of switch weapons, you will use **special attack Furioso**.
 
 _The description and features will be updated over time as I add new things._
 
@@ -26,6 +26,11 @@ All things that this mod adds:
 | Crystal atelier             |✅|❌|
 | Wheel industry              |❌|❌|
 | Durandal                    |❌|❌|
+
+### Dependencies
+ - NeoForge 1.20.4
+ - Curios Api 7.3.4(or later)
+ - GeckoLib 4.4.4(or later)
 
 ----------------------------------------------------------------------------------------------------------------
 
